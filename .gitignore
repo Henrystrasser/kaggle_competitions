@@ -1,0 +1,16 @@
+# Kaggle / Colab
+kaggle.json
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large data (add only if >100 MB)
+data/*
+!data/.gitkeep
+
+# Models / outputs
+*.pkl
+*.h5
+*.pth
+*.csv
+submission.csv
